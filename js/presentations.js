@@ -13,7 +13,7 @@
    ============================================= */
 (function () {
   var OWNER  = 'habtizerihun';
-  var REPO   = 'financial-training';
+  var REPO   = 'tadesse-woldetsadik';
   var BRANCH = 'main';
 
   var colors = ['res-green', 'res-teal', 'res-blue', 'res-orange', 'res-purple'];
