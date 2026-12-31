@@ -1,0 +1,409 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workshop Registration — Tadesse Woldetsadik Financial Professional</title>
+  <link rel="stylesheet" href="../styles/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="logo">
+        <span class="logo-icon"><img src="../images/logo.png" alt="Logo"></span>
+        <span>Tadesse <strong>Woldetsadik</strong></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="workshops.html">Workshops</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="finance101.html">Finance 101</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-social">
+        <a href="#" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+        <a href="#" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+        <a href="https://www.tiktok.com/@tadehgabreil" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+        <a href="https://www.youtube.com/channel/UCeRe7-lPbuRyB4tJ4_xKd1Q" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+      </div>      <div class="nav-cta">
+        <a href="assessment.html" class="btn btn-primary">Get Started</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="badge">Free Assessment</span>
+      <h1><span class="highlight">Workshop Registration</span></h1>
+      <p>Complete this short form so Tadesse can understand your financial profile, concerns, and goals — and tailor the right workshop or consultation for you.</p>
+    </div>
+  </section>
+
+  <!-- ===== FORM ===== -->
+  <section class="section f101-section">
+    <div class="container">
+      <form class="f101-form" id="finance-basicsForm" name="finance-basics" method="POST" data-netlify="true" novalidate>
+        <input type="hidden" name="form-name" value="finance-basics" />
+
+        <!-- Progress Bar -->
+        <div class="f101-progress">
+          <div class="progress-steps">
+            <div class="progress-step active" data-step="1"><span>1</span> Your Profile</div>
+            <div class="progress-step" data-step="2"><span>2</span> Your Concerns</div>
+            <div class="progress-step" data-step="3"><span>3</span> Take Action</div>
+            <div class="progress-step" data-step="4"><span>4</span> Best Time</div>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" id="progressFill" style="width:25%"></div></div>
+        </div>
+
+        <!-- ===== PAGE 1: PROFILE ===== -->
+        <div class="f101-page active" id="page1">
+          <div class="f101-page-header">
+            <div class="f101-page-num">1</div>
+            <div>
+              <h2>Your Financial Profile</h2>
+              <p>Let's start with some basic information.</p>
+            </div>
+          </div>
+
+          <div class="f101-fields">
+            <div class="form-group">
+              <label for="f101Name">Full Name *</label>
+              <input type="text" id="f101Name" name="name" placeholder="Your full name" required />
+              <span class="form-error" id="f101NameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="f101Address">Address</label>
+              <input type="text" id="f101Address" name="address" placeholder="Street address" />
+              <input type="text" id="f101Address2" name="address2" placeholder="City, State, ZIP" style="margin-top:8px;" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f101Phone">Phone Number *</label>
+                <input type="tel" id="f101Phone" name="phone" placeholder="(555) 000-0000" required />
+                <span class="form-error" id="f101PhoneError"></span>
+              </div>
+              <div class="form-group">
+                <label>Phone Type</label>
+                <div class="checkbox-row">
+                  <label class="checkbox-label"><input type="checkbox" name="f101PhoneType" value="work" /> Work</label>
+                  <label class="checkbox-label"><input type="checkbox" name="f101PhoneType" value="home" /> Home</label>
+                  <label class="checkbox-label"><input type="checkbox" name="f101PhoneType" value="cell" /> Cell</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="f101Email">Email Address *</label>
+              <input type="email" id="f101Email" name="email" placeholder="your@email.com" required />
+              <span class="form-error" id="f101EmailError"></span>
+            </div>
+
+            <div class="form-group">
+              <label>I Am A/N: *</label>
+              <div class="checkbox-row">
+                <label class="checkbox-label"><input type="checkbox" name="employment" value="employee" id="empEmployee" /> Employee</label>
+                <label class="checkbox-label"><input type="checkbox" name="employment" value="self-employed" id="empSelf" /> Self-Employed</label>
+                <label class="checkbox-label"><input type="checkbox" name="employment" value="business-owner" id="empBiz" /> Business Owner</label>
+              </div>
+              <span class="form-error" id="f101EmpError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="f101Company">Name of Company</label>
+              <input type="text" id="f101Company" name="company" placeholder="Your employer or company name (if applicable)" />
+            </div>
+          </div>
+
+          <div class="f101-nav">
+            <div></div>
+            <button type="button" class="btn btn-primary btn-lg" id="nextBtn1">Next: Your Concerns →</button>
+          </div>
+        </div>
+
+        <!-- ===== PAGE 2: FINANCIAL CONCERNS ===== -->
+        <div class="f101-page" id="page2">
+          <div class="f101-page-header">
+            <div class="f101-page-num">2</div>
+            <div>
+              <h2>"What are <em>YOUR</em> financial concerns?"</h2>
+              <p>Help us understand your priorities and current situation.</p>
+            </div>
+          </div>
+
+          <div class="f101-fields">
+
+            <div class="form-group">
+              <label>When saving for your future, what is your priority?</label>
+              <div class="checkbox-row">
+                <label class="checkbox-label"><input type="checkbox" name="savingsPriority" value="growth" /> Growth</label>
+                <label class="checkbox-label"><input type="checkbox" name="savingsPriority" value="safety" /> Safety</label>
+                <label class="checkbox-label"><input type="checkbox" name="savingsPriority" value="both" /> Growth &amp; Safety</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Is your current savings enough to support:</label>
+              <div class="yn-table">
+                <div class="yn-header"><span>Y</span><span>N</span></div>
+                <div class="yn-row">
+                  <div class="yn-label">Children's Education</div>
+                  <label class="yn-radio"><input type="radio" name="savingsEducation" value="yes" /> Yes</label>
+                  <label class="yn-radio"><input type="radio" name="savingsEducation" value="no" /> No</label>
+                </div>
+                <div class="yn-row">
+                  <div class="yn-label">Unforeseen Emergencies (job loss, medical bills, major repairs)</div>
+                  <label class="yn-radio"><input type="radio" name="savingsEmergency" value="yes" /> Yes</label>
+                  <label class="yn-radio"><input type="radio" name="savingsEmergency" value="no" /> No</label>
+                </div>
+                <div class="yn-row">
+                  <div class="yn-label">Comfortable Retirement</div>
+                  <label class="yn-radio"><input type="radio" name="savingsRetirement" value="yes" /> Yes</label>
+                  <label class="yn-radio"><input type="radio" name="savingsRetirement" value="no" /> No</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="currentAge">Current Age</label>
+                <input type="number" id="currentAge" name="currentAge" placeholder="e.g. 35" min="18" max="99" />
+              </div>
+              <div class="form-group">
+                <label for="retirementAge">Ideal Retirement Age</label>
+                <input type="number" id="retirementAge" name="retirementAge" placeholder="e.g. 65" min="40" max="99" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Do you have outstanding debts (mortgage, student loans, credit cards) that may affect your long-term goals?</label>
+              <div class="checkbox-row">
+                <label class="checkbox-label"><input type="radio" name="hasDebt" value="yes" /> Yes</label>
+                <label class="checkbox-label"><input type="radio" name="hasDebt" value="no" /> No</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Do you already have a plan to provide for your family and replace your income in case of:</label>
+              <div class="yn-table">
+                <div class="yn-header"><span>Y</span><span>N</span></div>
+                <div class="yn-row">
+                  <div class="yn-label">Disability</div>
+                  <label class="yn-radio"><input type="radio" name="planDisability" value="yes" /> Yes</label>
+                  <label class="yn-radio"><input type="radio" name="planDisability" value="no" /> No</label>
+                </div>
+                <div class="yn-row">
+                  <div class="yn-label">Long-Term Illness / Long-Term Care</div>
+                  <label class="yn-radio"><input type="radio" name="planIllness" value="yes" /> Yes</label>
+                  <label class="yn-radio"><input type="radio" name="planIllness" value="no" /> No</label>
+                </div>
+                <div class="yn-row">
+                  <div class="yn-label">Unexpected Death</div>
+                  <label class="yn-radio"><input type="radio" name="planDeath" value="yes" /> Yes</label>
+                  <label class="yn-radio"><input type="radio" name="planDeath" value="no" /> No</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Will your current situation allow you to reach your goals?</label>
+              <div class="checkbox-row">
+                <label class="checkbox-label"><input type="radio" name="canReachGoals" value="yes" /> Yes</label>
+                <label class="checkbox-label"><input type="radio" name="canReachGoals" value="no" /> No</label>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="f101-nav">
+            <button type="button" class="btn btn-outline btn-lg" id="backBtn2">← Back</button>
+            <button type="button" class="btn btn-primary btn-lg" id="nextBtn2">Next: Take Action →</button>
+          </div>
+        </div>
+
+        <!-- ===== PAGE 3: TAKE ACTION ===== -->
+        <div class="f101-page" id="page3">
+          <div class="f101-page-header">
+            <div class="f101-page-num">3</div>
+            <div>
+              <h2>Take Action</h2>
+              <p>Tell us who can benefit and what topics interest you most.</p>
+            </div>
+          </div>
+
+          <div class="f101-fields">
+
+            <div class="form-group">
+              <label>Are there any individuals, organizations, or groups you know who would benefit from our financial literacy workshops?</label>
+              <div class="checkbox-row">
+                <label class="checkbox-label"><input type="radio" name="referrals" value="yes" id="refYes" /> Yes</label>
+                <label class="checkbox-label"><input type="radio" name="referrals" value="no" /> No</label>
+              </div>
+            </div>
+
+            <div class="form-group" id="referralListGroup" style="display:none;">
+              <label for="referralList">If yes, please list:</label>
+              <textarea id="referralList" name="referralList" rows="3" placeholder="Names, organizations, or groups..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label>Which workshop topics would you be interested in? <em>(select all that apply)</em></label>
+              <div class="checkbox-col topics-check">
+                <label class="checkbox-label"><input type="checkbox" name="topics" value="retirement" /> Retirement &amp; Social Security Income</label>
+                <label class="checkbox-label"><input type="checkbox" name="topics" value="investments" /> Investments</label>
+                <label class="checkbox-label"><input type="checkbox" name="topics" value="debt" /> Debt Free Solutions</label>
+                <label class="checkbox-label"><input type="checkbox" name="topics" value="college" /> College Planning</label>
+                <label class="checkbox-label"><input type="checkbox" name="topics" value="insurance" /> Insurance Protection &amp; Long-Term Care Insurance</label>
+                <label class="checkbox-label"><input type="checkbox" name="topics" value="estate" /> Estate Preservation</label>
+                <label class="checkbox-label"><input type="checkbox" name="topics" value="cashflow" /> Increasing Cash Flow</label>
+                <label class="checkbox-label"><input type="checkbox" name="topics" value="business" /> Starting a New Business</label>
+              </div>
+            </div>
+
+            <div class="form-group f101-commitment">
+              <label class="checkbox-label checkbox-big">
+                <input type="checkbox" name="commitment" id="commitCheck" value="yes" />
+                <span>✅ <em>Yes, include me as one of the 30 million financially educated families!</em></span>
+              </label>
+            </div>
+
+          </div>
+
+          <div class="f101-nav">
+            <button type="button" class="btn btn-outline btn-lg" id="backBtn3">← Back</button>
+            <button type="button" class="btn btn-primary btn-lg" id="nextBtn3">Next: Best Time →</button>
+          </div>
+        </div>
+
+        <!-- ===== PAGE 4: BEST TIME ===== -->
+        <div class="f101-page" id="page4">
+          <div class="f101-page-header">
+            <div class="f101-page-num">4</div>
+            <div>
+              <h2>Best Time to Contact You</h2>
+              <p>Mark all that apply so Tadesse can reach you at a convenient time.</p>
+            </div>
+          </div>
+
+          <div class="f101-fields">
+
+            <div class="form-group">
+              <label>Best Days to Reach You:</label>
+              <div class="checkbox-row checkbox-days">
+                <label class="checkbox-label"><input type="checkbox" name="contactDays" value="Sun" /> Sun</label>
+                <label class="checkbox-label"><input type="checkbox" name="contactDays" value="Mon" /> Mon</label>
+                <label class="checkbox-label"><input type="checkbox" name="contactDays" value="Tue" /> Tue</label>
+                <label class="checkbox-label"><input type="checkbox" name="contactDays" value="Wed" /> Wed</label>
+                <label class="checkbox-label"><input type="checkbox" name="contactDays" value="Thu" /> Thu</label>
+                <label class="checkbox-label"><input type="checkbox" name="contactDays" value="Fri" /> Fri</label>
+                <label class="checkbox-label"><input type="checkbox" name="contactDays" value="Sat" /> Sat</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Preferred Time(s):</label>
+              <div class="checkbox-col">
+                <label class="checkbox-label"><input type="checkbox" name="contactTimes" value="morning" /> Morning (8am – 12pm)</label>
+                <label class="checkbox-label"><input type="checkbox" name="contactTimes" value="afternoon" /> Afternoon (12pm – 4pm)</label>
+                <label class="checkbox-label"><input type="checkbox" name="contactTimes" value="evening" /> Evening (4pm – 8pm)</label>
+                <label class="checkbox-label other-time">
+                  <input type="checkbox" name="contactTimes" value="other" id="otherTimeCheck" /> Other:
+                  <input type="text" id="otherTimeText" name="otherTime" placeholder="Specify time..." class="other-time-input" />
+                </label>
+              </div>
+            </div>
+
+            <div class="f101-disclaimer">
+              <p>This form is for informational purposes only, not an offer or solicitation to buy or sell financial products or services and should not be relied upon to make any financial decisions. Consult your own tax and legal professional for advice on your situation and the concepts presented here.</p>
+            </div>
+
+          </div>
+
+          <div class="f101-nav">
+            <button type="button" class="btn btn-outline btn-lg" id="backBtn4">← Back</button>
+            <button type="submit" class="btn btn-primary btn-lg" id="submitBtn">Submit Registration ✅</button>
+          </div>
+        </div>
+
+        <!-- ===== SUCCESS ===== -->
+        <div class="f101-page" id="pageSuccess">
+          <div class="f101-success">
+            <div class="success-icon">✅</div>
+            <h2>Thank You!</h2>
+            <p>Your Financial Assessment Survey has been submitted. <strong>Tadesse Woldetsadik</strong> will review your responses and reach out within 24 hours to discuss your financial goals and next steps.</p>
+            <div class="success-contact">
+              <p>In the meantime, you can reach Tadesse directly at:</p>
+              <p><strong>📞 <a href="tel:2408838622">240-883-8622</a></strong></p>
+              <p><strong>📧 <a href="mailto:twfinancialt@gmail.com">twfinancialt@gmail.com</a></strong></p>
+            </div>
+            <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:28px;">
+              <a href="workshops.html" class="btn btn-primary btn-lg">Explore Workshops</a>
+              <a href="../index.html" class="btn btn-outline btn-lg">Back to Home</a>
+            </div>
+          </div>
+        </div>
+
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo logo-white">
+            <span class="logo-icon"><img src="../images/logo.png" alt="Logo"></span>
+            <span>Tadesse <strong>Woldetsadik</strong></span>
+          </a>
+          <p>Licensed Financial Professional<br>Let Us Build Strong Financial Foundation — Saving Your Future</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="workshops.html">Workshops</a></li>
+            <li><a href="finance101.html">Finance 101</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Workshop Topics</h4>
+          <ul>
+            <li><a href="workshops.html">Increase Cash Flow</a></li>
+            <li><a href="workshops.html">Debt Management</a></li>
+            <li><a href="workshops.html">Retirement Planning</a></li>
+            <li><a href="workshops.html">Estate Preservation</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact Tadesse</h4>
+          <ul>
+            <li>📞 240-883-8622</li>
+            <li>📧 twfinancialt@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Tadesse Woldetsadik, Licensed Financial Professional. All rights reserved.</p>
+        <p class="footer-disclaimer">This website is for informational purposes only, not an offer or solicitation to buy or sell financial products or services.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

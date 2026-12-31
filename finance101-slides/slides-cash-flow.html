@@ -1,0 +1,205 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Increase Cash Flow — Finance 101</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --green: #1a7a4a; --dark: #0f2117; --gray: #526858; --light: #f0f8f3; --border: #b6ddc8; }
+    body { font-family: 'Inter', sans-serif; background: var(--light); padding: 0 0 80px; }
+
+    /* NAV */
+    .topbar { background: var(--dark); padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; }
+    .topbar a { color: #2d9e63; font-size: 13px; font-weight: 600; }
+    .topbar span { color: #fff; font-size: 14px; font-weight: 700; }
+
+    /* SLIDES */
+    .slide {
+      max-width: 760px; margin: 24px auto; background: #fff;
+      border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,.1);
+      border: 1px solid var(--border);
+    }
+    .slide-header {
+      padding: 28px 32px; color: #fff;
+      background: linear-gradient(135deg, #1a7a4a, #2d9e63);
+    }
+    .slide-num { font-size: 11px; font-weight: 700; opacity: .7; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+    .slide-header h2 { font-size: 24px; font-weight: 800; margin-bottom: 8px; }
+    .slide-header p { font-size: 14px; opacity: .85; line-height: 1.6; }
+    .slide-body { padding: 28px 32px; }
+    .slide-body h3 { font-size: 16px; font-weight: 700; color: var(--green); margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
+    .slide-body h3::before { content: '▶'; font-size: 11px; }
+    .points { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+    .point { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: var(--dark); line-height: 1.6; }
+    .point::before { content: '→'; color: var(--green); font-weight: 800; flex-shrink: 0; margin-top: 1px; }
+    .tip-box { background: var(--light); border-left: 4px solid var(--green); border-radius: 0 8px 8px 0; padding: 14px 16px; margin-top: 16px; }
+    .tip-box strong { font-size: 12px; color: var(--green); text-transform: uppercase; letter-spacing: .5px; display: block; margin-bottom: 6px; }
+    .tip-box p { font-size: 13px; color: var(--gray); line-height: 1.6; }
+    .slide-footer { padding: 16px 32px; background: var(--light); border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+    .slide-footer span { font-size: 12px; color: var(--gray); }
+    .slide-nav { display: flex; gap: 10px; }
+    .slide-btn { padding: 8px 16px; border-radius: 6px; font-size: 12px; font-weight: 700; cursor: pointer; border: none; font-family: inherit; }
+    .slide-btn.prev { background: #fff; border: 1.5px solid var(--border); color: var(--gray); }
+    .slide-btn.next { background: var(--green); color: #fff; }
+
+    /* TOOLBAR */
+    .toolbar { position: fixed; bottom: 0; left: 0; right: 0; background: var(--dark); padding: 10px 24px; display: flex; align-items: center; justify-content: space-between; border-top: 3px solid var(--green); }
+    .toolbar-left { display: flex; gap: 10px; align-items: center; }
+    .toolbar span { color: #7a9485; font-size: 12px; }
+    .tbtn { padding: 8px 16px; background: var(--green); color: #fff; border-radius: 6px; font-size: 12px; font-weight: 700; border: none; cursor: pointer; font-family: inherit; }
+    .tbtn:hover { background: #145f39; }
+    .back-btn { color: #2d9e63; font-size: 13px; font-weight: 600; }
+
+    @media print { .toolbar, .topbar { display: none; } body { padding: 0; } }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <a href="../pages/finance101.html">← Back to Finance 101</a>
+    <span>💵 Increase Cash Flow</span>
+    <a href="../pages/assessment.html">Take Assessment →</a>
+  </div>
+
+  <!-- SLIDE 1 -->
+  <div class="slide" id="slide1">
+    <div class="slide-header">
+      <div class="slide-num">Slide 1 of 4</div>
+      <h2>Increase Cash Flow</h2>
+      <p>Learn how to find hidden money in your budget and keep more of what you earn every month.</p>
+    </div>
+    <div class="slide-body">
+      <h3>What is Cash Flow?</h3>
+      <div class="points">
+        <div class="point">Cash flow is the difference between money coming IN and money going OUT each month</div>
+        <div class="point">Positive cash flow = you have money left over after all expenses</div>
+        <div class="point">Negative cash flow = you spend more than you earn — this leads to debt</div>
+        <div class="point">Most people don't know their monthly cash flow — that's the first problem to fix</div>
+      </div>
+      <div class="tip-box">
+        <strong>💡 Key Insight</strong>
+        <p>You don't need to earn more to improve cash flow. Most people can free up $200–$500/month just by identifying and eliminating spending leaks.</p>
+      </div>
+    </div>
+    <div class="slide-footer">
+      <span>Slide 1 of 4</span>
+      <div class="slide-nav">
+        <button class="slide-btn next" onclick="showSlide(2)">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 2 -->
+  <div class="slide" id="slide2" style="display:none;">
+    <div class="slide-header">
+      <div class="slide-num">Slide 2 of 4</div>
+      <h2>Where Does Your Money Go?</h2>
+      <p>Identifying spending leaks is the first step to improving your cash flow.</p>
+    </div>
+    <div class="slide-body">
+      <h3>Common Spending Leaks</h3>
+      <div class="points">
+        <div class="point">Unused subscriptions (streaming, gym memberships, apps)</div>
+        <div class="point">Eating out / takeout — often 3–5x more expensive than cooking at home</div>
+        <div class="point">Impulse purchases and unplanned shopping</div>
+        <div class="point">High-interest debt payments eating into monthly income</div>
+        <div class="point">Insurance premiums not reviewed in years — may be over-paying</div>
+      </div>
+      <div class="tip-box">
+        <strong>💡 Action Step</strong>
+        <p>Review your last 3 months of bank statements. Highlight every charge you forgot about or didn't plan for. These are your spending leaks.</p>
+      </div>
+    </div>
+    <div class="slide-footer">
+      <span>Slide 2 of 4</span>
+      <div class="slide-nav">
+        <button class="slide-btn prev" onclick="showSlide(1)">← Prev</button>
+        <button class="slide-btn next" onclick="showSlide(3)">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 3 -->
+  <div class="slide" id="slide3" style="display:none;">
+    <div class="slide-header">
+      <div class="slide-num">Slide 3 of 4</div>
+      <h2>Strategies to Increase Cash Flow</h2>
+      <p>Practical steps you can take this week to free up more money.</p>
+    </div>
+    <div class="slide-body">
+      <h3>Proven Strategies</h3>
+      <div class="points">
+        <div class="point"><strong>50/30/20 Rule:</strong> 50% needs, 30% wants, 20% savings & debt payoff</div>
+        <div class="point"><strong>Zero-Based Budgeting:</strong> Assign every dollar a purpose before the month begins</div>
+        <div class="point"><strong>Pay Yourself First:</strong> Automate savings before spending anything else</div>
+        <div class="point"><strong>Negotiate bills:</strong> Call providers (insurance, cable, phone) and ask for a better rate</div>
+        <div class="point"><strong>Consolidate debt:</strong> Combine high-interest debts into one lower-rate payment</div>
+      </div>
+      <div class="tip-box">
+        <strong>💡 Pro Tip</strong>
+        <p>Freeing up just $300/month and investing it at 7% average return = over $360,000 in 30 years due to compound interest.</p>
+      </div>
+    </div>
+    <div class="slide-footer">
+      <span>Slide 3 of 4</span>
+      <div class="slide-nav">
+        <button class="slide-btn prev" onclick="showSlide(2)">← Prev</button>
+        <button class="slide-btn next" onclick="showSlide(4)">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 4 -->
+  <div class="slide" id="slide4" style="display:none;">
+    <div class="slide-header" style="background:linear-gradient(135deg,#0f5c35,#1a7a4a);">
+      <div class="slide-num">Slide 4 of 4</div>
+      <h2>Your Action Plan</h2>
+      <p>Start improving your cash flow this week with these simple steps.</p>
+    </div>
+    <div class="slide-body">
+      <h3>This Week's Action Steps</h3>
+      <div class="points">
+        <div class="point">Track ALL spending for 7 days — write it down or use an app</div>
+        <div class="point">Cancel at least ONE unused subscription</div>
+        <div class="point">Create a simple monthly budget using the 50/30/20 rule</div>
+        <div class="point">Set up an automatic transfer of even $25 to a savings account</div>
+        <div class="point">Complete the Financial Assessment Survey to get a personalized plan</div>
+      </div>
+      <div class="tip-box">
+        <strong>🎯 Remember</strong>
+        <p>Small changes compound into big results. You don't need to fix everything at once — just start with one step today.</p>
+      </div>
+    </div>
+    <div class="slide-footer">
+      <span>Slide 4 of 4 — More lessons coming soon</span>
+      <div class="slide-nav">
+        <button class="slide-btn prev" onclick="showSlide(3)">← Prev</button>
+        <a href="../pages/finance101.html" class="slide-btn next" style="text-decoration:none;">Back to Topics</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOOLBAR -->
+  <div class="toolbar">
+    <div class="toolbar-left">
+      <span id="slideIndicator">Slide 1 of 4</span>
+      <button class="tbtn" onclick="window.print()">🖨️ Print</button>
+    </div>
+    <a class="back-btn" href="../pages/finance101.html">← All Topics</a>
+  </div>
+
+  <script>
+    var current = 1; var total = 4;
+    function showSlide(n) {
+      document.getElementById('slide' + current).style.display = 'none';
+      current = n;
+      document.getElementById('slide' + current).style.display = 'block';
+      document.getElementById('slideIndicator').textContent = 'Slide ' + current + ' of ' + total;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>

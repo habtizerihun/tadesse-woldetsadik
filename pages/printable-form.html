@@ -1,0 +1,303 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Finance Basics — Intake Form</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif; background: #f0f8f3;
+      display: flex; flex-direction: column; align-items: center;
+      padding: 24px 16px 80px; min-height: 100vh;
+    }
+
+    .form-page {
+      width: 540px; background: #fff; border-radius: 14px;
+      overflow: hidden; box-shadow: 0 12px 40px rgba(0,0,0,.12);
+      border: 2px solid #1a7a4a;
+    }
+
+    /* === HEADER === */
+    .form-header {
+      background: linear-gradient(135deg, #0f5c35, #1a7a4a, #2d9e63);
+      padding: 20px 28px; text-align: center; position: relative;
+    }
+    .form-header::before {
+      content: ''; position: absolute; top: -20px; right: -20px;
+      width: 80px; height: 80px; background: rgba(255,255,255,.05);
+      border-radius: 50%;
+    }
+    .form-header h1 {
+      font-size: 20px; font-weight: 900; color: #fff;
+      text-transform: uppercase; letter-spacing: 2px;
+    }
+    .form-header p {
+      font-size: 10px; color: rgba(255,255,255,.8); margin-top: 4px;
+      letter-spacing: .5px; text-transform: uppercase; font-weight: 500;
+    }
+
+    /* === SECTIONS === */
+    .form-section {
+      padding: 14px 24px; border-bottom: 1px solid #e6f4ed;
+    }
+    .form-section:last-of-type { border-bottom: none; }
+    .section-title {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 10px; font-weight: 800; color: #1a7a4a;
+      text-transform: uppercase; letter-spacing: .8px;
+      margin-bottom: 10px;
+    }
+    .section-arrow {
+      width: 20px; height: 20px; background: linear-gradient(135deg, #1a7a4a, #2d9e63);
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      color: #fff; font-size: 9px; font-weight: 800; flex-shrink: 0;
+    }
+
+    /* === FIELDS === */
+    .field-row { display: flex; gap: 12px; margin-bottom: 8px; }
+    .field { flex: 1; }
+    .field label {
+      font-size: 9px; font-weight: 700; color: #526858;
+      text-transform: uppercase; letter-spacing: .3px; display: block; margin-bottom: 2px;
+    }
+    .field .line {
+      width: 100%; height: 20px; border-bottom: 1.5px solid #1a7a4a;
+    }
+
+    /* === CHECKBOXES === */
+    .check-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 4px; }
+    .check-item {
+      display: flex; align-items: center; gap: 4px;
+      font-size: 10px; color: #0f2117; font-weight: 500;
+    }
+    .check-box {
+      width: 11px; height: 11px; border: 1.5px solid #1a7a4a;
+      border-radius: 2px; display: inline-block; flex-shrink: 0;
+    }
+
+    /* === Y/N TABLE === */
+    .yn-table { width: 100%; border-collapse: collapse; margin-top: 6px; }
+    .yn-table th {
+      text-align: center; font-size: 9px; font-weight: 800; color: #1a7a4a;
+      padding: 4px; width: 24px;
+    }
+    .yn-table td { padding: 4px 6px; font-size: 10px; border-bottom: 1px solid #f0f8f3; }
+    .yn-table td:first-child { color: #0f2117; font-weight: 500; }
+    .yn-table td:not(:first-child) { text-align: center; width: 24px; }
+    .yn-box {
+      width: 10px; height: 10px; border: 1.5px solid #1a7a4a;
+      border-radius: 2px; display: inline-block;
+    }
+
+    /* === TOPICS === */
+    .topics-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 12px; margin-top: 6px; }
+    .topic-item {
+      display: flex; align-items: center; gap: 6px;
+      font-size: 10px; color: #0f2117; font-weight: 500; padding: 3px 0;
+    }
+    .topic-arrow { color: #2d9e63; font-size: 9px; font-weight: 800; }
+
+    /* === COMMITMENT === */
+    .commitment-box {
+      margin: 0 24px 14px; padding: 10px 14px;
+      background: #f0f8f3; border: 1.5px solid #1a7a4a;
+      border-radius: 6px; text-align: center;
+    }
+    .commitment-box span {
+      font-size: 10px; font-weight: 700; color: #1a7a4a;
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+    }
+
+    /* === FOOTER === */
+    .form-footer {
+      padding: 12px 24px; text-align: center;
+      background: linear-gradient(135deg, #0f5c35, #1a7a4a);
+    }
+    .form-footer .name {
+      font-size: 12px; font-weight: 800; color: #fff;
+      text-transform: uppercase; letter-spacing: .5px;
+    }
+    .form-footer .title {
+      font-size: 9px; color: rgba(255,255,255,.8);
+      text-transform: uppercase; letter-spacing: .4px; margin-top: 2px;
+    }
+    .form-footer .contact {
+      font-size: 9px; color: rgba(255,255,255,.7); margin-top: 4px;
+    }
+
+    /* === DISCLAIMER === */
+    .disclaimer {
+      padding: 8px 24px; font-size: 7px; color: #7a9485;
+      text-align: center; line-height: 1.5; background: #f8fdf9;
+    }
+
+    /* Print */
+    .print-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 9999;
+      background: #0f2117; color: #fff; padding: 12px 24px;
+      display: flex; align-items: center; justify-content: center; gap: 16px;
+      font-size: 13px; border-top: 3px solid #1a7a4a;
+    }
+    .print-btn {
+      padding: 10px 24px; background: #1a7a4a; color: #fff;
+      border-radius: 6px; font-size: 14px; font-weight: 700;
+      cursor: pointer; border: none; font-family: inherit;
+    }
+    .print-btn:hover { background: #145f39; }
+    .print-hint { color: #7a9485; font-size: 12px; }
+
+    @media print {
+      body { background: #fff; padding: 0; margin: 0; }
+      .print-bar { display: none; }
+      .form-page { box-shadow: none; border: none; width: 100%; border-radius: 0; }
+    }
+    @page { margin: 5mm; size: letter portrait; }
+  </style>
+</head>
+<body>
+
+  <div class="form-page">
+
+    <!-- HEADER -->
+    <div class="form-header">
+      <h1>Finance Basics</h1>
+      <p>Foundations of Financial Success Program — Intake Form</p>
+    </div>
+
+    <!-- SECTION 1: PERSONAL INFO -->
+    <div class="form-section">
+      <div class="section-title"><span class="section-arrow">1</span> Your Information</div>
+      <div class="field-row">
+        <div class="field"><label>Full Name</label><div class="line"></div></div>
+        <div class="field"><label>Phone</label><div class="line"></div></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label>Email</label><div class="line"></div></div>
+        <div class="field"><label>Company</label><div class="line"></div></div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label>I Am A/N:</label>
+          <div class="check-row">
+            <span class="check-item"><span class="check-box"></span> Employee</span>
+            <span class="check-item"><span class="check-box"></span> Self-Employed</span>
+            <span class="check-item"><span class="check-box"></span> Business Owner</span>
+          </div>
+        </div>
+        <div class="field">
+          <label>Savings Priority:</label>
+          <div class="check-row">
+            <span class="check-item"><span class="check-box"></span> Growth</span>
+            <span class="check-item"><span class="check-box"></span> Safety</span>
+            <span class="check-item"><span class="check-box"></span> Both</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 2: FINANCIAL CONCERNS -->
+    <div class="form-section">
+      <div class="section-title"><span class="section-arrow">2</span> Your Financial Concerns</div>
+      <table class="yn-table">
+        <tr><th></th><th>Y</th><th>N</th></tr>
+        <tr><td>► Is your savings enough for children's education?</td><td><span class="yn-box"></span></td><td><span class="yn-box"></span></td></tr>
+        <tr><td>► Can you handle emergencies (job loss, medical, repairs)?</td><td><span class="yn-box"></span></td><td><span class="yn-box"></span></td></tr>
+        <tr><td>► Are you on track for comfortable retirement?</td><td><span class="yn-box"></span></td><td><span class="yn-box"></span></td></tr>
+        <tr><td>► Do you have a plan for disability?</td><td><span class="yn-box"></span></td><td><span class="yn-box"></span></td></tr>
+        <tr><td>► Do you have a plan for long-term illness/care?</td><td><span class="yn-box"></span></td><td><span class="yn-box"></span></td></tr>
+        <tr><td>► Do you have a plan for unexpected death?</td><td><span class="yn-box"></span></td><td><span class="yn-box"></span></td></tr>
+        <tr><td>► Do you have debts affecting long-term goals?</td><td><span class="yn-box"></span></td><td><span class="yn-box"></span></td></tr>
+        <tr><td>► Will your current situation reach your goals?</td><td><span class="yn-box"></span></td><td><span class="yn-box"></span></td></tr>
+      </table>
+      <div class="field-row" style="margin-top:8px;">
+        <div class="field"><label>Current Age</label><div class="line"></div></div>
+        <div class="field"><label>Ideal Retirement Age</label><div class="line"></div></div>
+      </div>
+    </div>
+
+    <!-- SECTION 3: TOPICS -->
+    <div class="form-section">
+      <div class="section-title"><span class="section-arrow">3</span> Workshop Topics of Interest</div>
+      <div class="topics-grid">
+        <div class="topic-item"><span class="topic-arrow">→</span> Retirement & Social Security</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> Investments</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> Debt Free Solutions</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> College Planning</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> Insurance & Long-Term Care</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> Estate Preservation</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> Increasing Cash Flow</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> Starting a New Business</div>
+      </div>
+    </div>
+
+    <!-- SECTION 4: BEST TIME -->
+    <div class="form-section">
+      <div class="section-title"><span class="section-arrow">4</span> Best Time to Contact You</div>
+      <div class="field-row">
+        <div class="field">
+          <label>Best Days:</label>
+          <div class="check-row">
+            <span class="check-item"><span class="check-box"></span> Sun</span>
+            <span class="check-item"><span class="check-box"></span> Mon</span>
+            <span class="check-item"><span class="check-box"></span> Tue</span>
+            <span class="check-item"><span class="check-box"></span> Wed</span>
+            <span class="check-item"><span class="check-box"></span> Thu</span>
+            <span class="check-item"><span class="check-box"></span> Fri</span>
+            <span class="check-item"><span class="check-box"></span> Sat</span>
+          </div>
+        </div>
+        <div class="field">
+          <label>Preferred Time:</label>
+          <div class="check-row">
+            <span class="check-item"><span class="check-box"></span> Morning</span>
+            <span class="check-item"><span class="check-box"></span> Afternoon</span>
+            <span class="check-item"><span class="check-box"></span> Evening</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- COMMITMENT -->
+    <div class="commitment-box">
+      <span><span class="check-box"></span> ► Yes, include me as one of the 30 million financially educated families!</span>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="form-footer">
+      <div class="name">Tadesse Woldetsadik</div>
+      <div class="title">Licensed Financial Professional</div>
+      <div class="contact">📞 240-883-8622 &nbsp;|&nbsp; 📧 twfinancialt@gmail.com &nbsp;|&nbsp; tadesse-woldetsadik.netlify.app</div>
+    </div>
+
+    <!-- DISCLAIMER -->
+    <div class="disclaimer">
+      This form is for informational purposes only, not an offer or solicitation to buy or sell financial products or services. Consult your own tax and legal professional for advice on your situation.
+    </div>
+
+  </div>
+
+  <!-- PRINT BAR -->
+  <div class="print-bar">
+    <span class="print-hint">Save as image or PDF.</span>
+    <button class="print-btn" onclick="window.print()">🖨️ Save as PDF</button>
+    <button class="print-btn" onclick="downloadAsImage()">📥 Download as Image</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script>
+    function downloadAsImage() {
+      var form = document.querySelector('.form-page');
+      html2canvas(form, { scale: 2, useCORS: true }).then(function(canvas) {
+        var link = document.createElement('a');
+        link.download = 'finance-basics-intake-form.png';
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+      });
+    }
+  </script>
+
+</body>
+</html>

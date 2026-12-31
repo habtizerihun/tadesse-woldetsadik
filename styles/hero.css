@@ -1,0 +1,113 @@
+/* =============================================
+   HOMEPAGE HERO — PREMIUM LOOK
+   Loaded after main.css, only affects the homepage hero
+   ============================================= */
+
+.hero {
+  position: relative; overflow: hidden;
+  padding: 130px 0 90px; min-height: 86vh;
+  display: flex; align-items: center;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(45,158,99,.35) 0%, transparent 45%),
+    radial-gradient(circle at 85% 80%, rgba(14,159,142,.30) 0%, transparent 45%),
+    linear-gradient(145deg, #0a1a10 0%, #0f3d24 50%, #145f39 100%);
+}
+
+/* subtle dot pattern */
+.hero::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(rgba(255,255,255,.07) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* soft glowing ring */
+.hero::after {
+  content: ''; position: absolute; right: -140px; top: -140px;
+  width: 420px; height: 420px; border-radius: 50%; pointer-events: none;
+  border: 1px solid rgba(255,255,255,.12);
+  box-shadow: 0 0 0 60px rgba(255,255,255,.03), 0 0 0 120px rgba(255,255,255,.02);
+}
+
+.hero .container { position: relative; z-index: 1; width: 100%; }
+
+.hero-centered { max-width: 820px; animation: heroFade .9s ease both; }
+
+.hero .badge {
+  background: rgba(255,255,255,.12); color: #bbf7d0;
+  border: 1px solid rgba(255,255,255,.28);
+  padding: 7px 18px; font-size: 12px; font-weight: 700;
+  letter-spacing: 1.4px; text-transform: uppercase; backdrop-filter: blur(6px);
+}
+
+.hero-centered h1 {
+  color: #fff; font-size: clamp(38px, 6vw, 68px);
+  font-weight: 800; line-height: 1.08; letter-spacing: -1px;
+  text-shadow: 0 4px 24px rgba(0,0,0,.25);
+}
+
+.hero .highlight {
+  background: linear-gradient(135deg, #86efac 0%, #5eead4 100%);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-centered .hero-sub {
+  color: rgba(255,255,255,.82); font-size: 18px; max-width: 600px;
+}
+
+/* buttons */
+.hero .hero-actions { gap: 16px; }
+.hero .btn { border-radius: 100px; padding: 15px 30px; font-size: 15px; }
+.hero .btn-primary {
+  background: #fff; color: var(--green-dark); border-color: #fff;
+  box-shadow: 0 8px 28px rgba(0,0,0,.28);
+}
+.hero .btn-primary:hover {
+  background: #bbf7d0; border-color: #bbf7d0; color: var(--green-dark);
+  transform: translateY(-3px); box-shadow: 0 12px 32px rgba(0,0,0,.35);
+}
+.hero .btn-outline {
+  background: rgba(255,255,255,.08); color: #fff;
+  border-color: rgba(255,255,255,.45); backdrop-filter: blur(6px);
+}
+.hero .btn-outline:hover {
+  background: rgba(255,255,255,.2); border-color: #fff; transform: translateY(-3px);
+}
+
+/* stats in a glass bar */
+.hero-centered .hero-stats {
+  background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.18);
+  border-radius: 18px; padding: 20px 36px; gap: 34px;
+  backdrop-filter: blur(10px); box-shadow: 0 10px 30px rgba(0,0,0,.2);
+}
+.hero .stat strong { color: #fff; font-size: 30px; }
+.hero .stat span { color: rgba(255,255,255,.72); font-size: 12px; letter-spacing: .4px; }
+.hero .stat-divider { background: rgba(255,255,255,.25); }
+
+/* dark navigation bar to match the hero (homepage only) */
+.navbar {
+  background: rgba(18,84,50,.94); backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255,255,255,.12);
+}
+.navbar.scrolled { box-shadow: 0 6px 24px rgba(0,0,0,.35); }
+.navbar .logo { color: #fff; }
+.navbar .nav-links a { color: rgba(255,255,255,.82); }
+.navbar .nav-links a:hover,
+.navbar .nav-links a.active { color: #fff; background: rgba(255,255,255,.14); }
+.navbar .nav-social a { color: rgba(255,255,255,.85); }
+.navbar .nav-social a:hover { color: #86efac; }
+.navbar .hamburger span { background: #fff; }
+@media (max-width: 768px) {
+  .navbar .nav-links.open { background: #0a1a10; border-bottom: 1px solid rgba(255,255,255,.12); }
+}
+
+@keyframes heroFade {
+  from { opacity: 0; transform: translateY(22px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .hero { padding: 110px 0 70px; min-height: auto; }
+  .hero-centered .hero-stats { flex-wrap: wrap; justify-content: center; padding: 18px 20px; gap: 20px; }
+  .hero .btn { width: 100%; }
+}

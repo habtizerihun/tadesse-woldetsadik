@@ -1,0 +1,278 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Financial Workshop Flyer — Tadesse Woldetsadik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif; background: #f0f8f3;
+      display: flex; flex-direction: column; align-items: center;
+      padding: 24px 16px 80px; min-height: 100vh;
+    }
+
+    .flyer {
+      width: 520px; background: #fff; border-radius: 14px;
+      overflow: hidden; box-shadow: 0 12px 40px rgba(0,0,0,.12);
+      border: 2px solid #1a7a4a;
+    }
+
+    /* === HEADER === */
+    .flyer-header {
+      background: linear-gradient(135deg, #0f5c35, #1a7a4a, #2d9e63);
+      padding: 28px 28px 24px; text-align: center; position: relative;
+      overflow: hidden;
+    }
+    .flyer-header::before {
+      content: ''; position: absolute; top: -30px; right: -30px;
+      width: 100px; height: 100px; background: rgba(255,255,255,.06);
+      border-radius: 50%;
+    }
+    .flyer-header::after {
+      content: ''; position: absolute; bottom: -20px; left: -20px;
+      width: 60px; height: 60px; background: rgba(255,255,255,.04);
+      border-radius: 50%;
+    }
+    .flyer-header h1 {
+      font-size: 28px; font-weight: 900; color: #fff;
+      letter-spacing: 3px; line-height: 1.2; text-transform: uppercase;
+    }
+    .flyer-header h1 span { display: block; }
+    .flyer-header .subtitle {
+      font-size: 11px; color: rgba(255,255,255,.8); margin-top: 10px;
+      letter-spacing: 1px; text-transform: uppercase; font-weight: 500;
+    }
+
+    /* === INTRO === */
+    .flyer-intro {
+      padding: 18px 28px; text-align: center;
+      background: linear-gradient(180deg, #f8fdf9, #fff);
+      border-bottom: 1px solid #e6f4ed;
+    }
+    .flyer-intro p {
+      font-size: 12px; color: #334155; line-height: 1.7; font-style: italic;
+    }
+
+    /* === PILLARS === */
+    .flyer-pillars { padding: 18px 28px 14px; }
+    .pillar {
+      display: flex; align-items: flex-start; gap: 12px;
+      padding: 12px 0; border-bottom: 1px solid #e6f4ed;
+    }
+    .pillar:last-child { border-bottom: none; }
+    .pillar-arrow {
+      width: 28px; height: 28px; background: linear-gradient(135deg, #1a7a4a, #2d9e63);
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      color: #fff; font-size: 12px; font-weight: 800; flex-shrink: 0; margin-top: 2px;
+    }
+    .pillar-content { flex: 1; }
+    .pillar-title {
+      font-size: 12px; font-weight: 800; color: #1a7a4a;
+      text-transform: uppercase; letter-spacing: .5px; margin-bottom: 3px;
+    }
+    .pillar p {
+      font-size: 11px; color: #526858; line-height: 1.5;
+    }
+
+    /* === TOPICS === */
+    .flyer-topics-section {
+      padding: 16px 28px 18px; background: #f0f8f3;
+      border-top: 2px solid #b6ddc8; border-bottom: 2px solid #b6ddc8;
+    }
+    .topics-title {
+      font-size: 11px; font-weight: 800; color: #1a7a4a;
+      text-transform: uppercase; letter-spacing: 1px;
+      margin-bottom: 12px; text-align: center;
+    }
+    .topics-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px;
+    }
+    .topic-item {
+      font-size: 10px; font-weight: 600; color: #0f2117;
+      padding: 5px 0; display: flex; align-items: center; gap: 8px;
+    }
+    .topic-bullet {
+      width: 6px; height: 6px; background: #1a7a4a; border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .topic-arrow {
+      color: #2d9e63; font-size: 10px; font-weight: 800; flex-shrink: 0;
+    }
+
+    /* === CTA === */
+    .flyer-cta {
+      padding: 20px 28px; text-align: center;
+      background: linear-gradient(135deg, #0f5c35, #1a7a4a);
+    }
+    .cta-lines { margin-bottom: 10px; }
+    .cta-line {
+      font-size: 13px; font-weight: 800; color: #fff;
+      text-transform: uppercase; letter-spacing: 1.5px;
+      margin-bottom: 3px;
+    }
+    .cta-line .arrow { color: #4ade80; margin-right: 6px; }
+    .cta-tagline {
+      font-size: 10px; color: rgba(255,255,255,.75); margin-top: 8px;
+      font-style: italic; line-height: 1.5;
+    }
+
+    /* === FOOTER === */
+    .flyer-footer {
+      padding: 16px 28px; display: flex; align-items: center;
+      justify-content: center; gap: 18px; background: #fff;
+      border-top: 1px solid #e6f4ed;
+    }
+    .flyer-qr {
+      width: 64px; height: 64px; background: #fff; border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0; border: 2px solid #1a7a4a;
+    }
+    .flyer-name { text-align: center; }
+    .flyer-name .name {
+      font-size: 14px; font-weight: 800; color: #0f2117;
+      text-transform: uppercase; letter-spacing: .5px;
+    }
+    .flyer-name .title {
+      font-size: 10px; color: #1a7a4a; font-weight: 600;
+      text-transform: uppercase; letter-spacing: .4px; margin-top: 2px;
+    }
+    .flyer-name .url {
+      font-size: 9px; color: #526858; margin-top: 3px;
+    }
+
+    /* Print bar */
+    .print-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 9999;
+      background: #0f2117; color: #fff; padding: 12px 24px;
+      display: flex; align-items: center; justify-content: center; gap: 16px;
+      font-size: 13px; border-top: 3px solid #1a7a4a;
+    }
+    .print-btn {
+      padding: 10px 24px; background: #1a7a4a; color: #fff;
+      border-radius: 6px; font-size: 14px; font-weight: 700;
+      cursor: pointer; border: none; font-family: inherit;
+    }
+    .print-btn:hover { background: #145f39; }
+    .print-hint { color: #7a9485; font-size: 12px; }
+
+    @media print {
+      body { background: #fff; padding: 0; margin: 0; }
+      .print-bar { display: none; }
+      .flyer { box-shadow: none; border: none; width: 100%; border-radius: 0; }
+    }
+    @page { margin: 5mm; size: letter portrait; }
+  </style>
+</head>
+<body>
+
+  <div class="flyer">
+
+    <!-- HEADER -->
+    <div class="flyer-header">
+      <h1><span>Build.</span> <span>Grow.</span> <span>Protect.</span></h1>
+      <div class="subtitle">A Practical Guide to a Stronger Financial Future</div>
+    </div>
+
+    <!-- INTRO -->
+    <div class="flyer-intro">
+      <p>Discover practical strategies to help you make confident financial decisions, strengthen your position, and work toward long-term security.</p>
+    </div>
+
+    <!-- 3 PILLARS -->
+    <div class="flyer-pillars">
+      <div class="pillar">
+        <div class="pillar-arrow">▶</div>
+        <div class="pillar-content">
+          <div class="pillar-title">Build — Strengthen Your Foundation</div>
+          <p>Create healthy money habits, improve cash flow, and establish a solid financial base.</p>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-arrow">▶</div>
+        <div class="pillar-content">
+          <div class="pillar-title">Grow — Resources Into Opportunities</div>
+          <p>Learn approaches for saving, investing, and building assets with long-term goals in mind.</p>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-arrow">▶</div>
+        <div class="pillar-content">
+          <div class="pillar-title">Protect — Safeguard What You're Building</div>
+          <p>Explore strategies for managing risks, protecting income, and preparing for the unexpected.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOPICS -->
+    <div class="flyer-topics-section">
+      <div class="topics-title">▼ Topics May Include ▼</div>
+      <div class="topics-grid">
+        <div class="topic-item"><span class="topic-arrow">→</span> Creating a Smarter Money Strategy</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> Building Financial Resilience</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> Making Money Work With Purpose</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> Preparing for Major Life Goals</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> Growing &amp; Diversifying Resources</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> Planning for Education Expenses</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> Confident Retirement Planning</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> Tax-Smart Financial Strategies</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> Protecting Financial Well-Being</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> Planning for Your Family's Future</div>
+        <div class="topic-item"><span class="topic-arrow">→</span> Preserving Wealth &amp; Legacy</div>
+        <div class="topic-item"><span class="topic-bullet"></span> &amp; More...</div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="flyer-cta">
+      <div class="cta-lines">
+        <div class="cta-line"><span class="arrow">►</span> Build Your Knowledge.</div>
+        <div class="cta-line"><span class="arrow">►</span> Grow Your Possibilities.</div>
+        <div class="cta-line"><span class="arrow">►</span> Protect Your Future.</div>
+      </div>
+      <div class="cta-tagline">Because financial success isn't just about making money — it's about knowing what to do with it.</div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="flyer-footer">
+      <div class="flyer-qr">
+        <canvas id="flyerQRCanvas" width="60" height="60"></canvas>
+      </div>
+      <div class="flyer-name">
+        <div class="name">Tadesse Woldetsadik</div>
+        <div class="title">Licensed Financial Professional</div>
+        <div class="url">tadesse-woldetsadik.netlify.app</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- PRINT BAR -->
+  <div class="print-bar">
+    <span class="print-hint">Save as image or PDF.</span>
+    <button class="print-btn" onclick="window.print()">🖨️ Save as PDF</button>
+    <button class="print-btn" onclick="downloadAsImage()">📥 Download as Image</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script>
+    window.addEventListener('load', function() {
+      var c = document.getElementById('flyerQRCanvas');
+      if (c) setTimeout(function(){ generateQR(c, 'https://tadesse-woldetsadik.netlify.app', 60); }, 500);
+    });
+
+    function downloadAsImage() {
+      var flyer = document.querySelector('.flyer');
+      html2canvas(flyer, { scale: 2, useCORS: true }).then(function(canvas) {
+        var link = document.createElement('a');
+        link.download = 'financial-workshop-flyer.png';
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+      });
+    }
+  </script>
+</body>
+</html>
